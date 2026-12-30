@@ -1,0 +1,47 @@
+# Local preferences, window geometry, per-user library and artwork
+/config*.json
+!/config.example.json
+/library*.json
+/.splash-window*.json
+/covers/
+/media/
+*.log
+*.tmp
+*.bak
+*.lnk
+
+# Local builds and downloaded dependencies
+*.exe
+*.dll
+*.pdb
+*.7z
+*.zip
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Generated media and test artifacts
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.dat
+*.jpg
+*.png
+/tests/*-results.txt
+/manager/tests/results-*.txt
+
+# Local secrets
+.env
+.env.*
+*.key
+*.pfx
+*.pem
+Thumbs.db
+Desktop.ini

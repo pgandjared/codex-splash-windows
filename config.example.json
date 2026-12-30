@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "media": "media/Codex-Welcome.mp4",
+  "workshopRoot": "",
+  "fullscreen": true,
+  "matchWindow": true,
+  "untilReady": true,
+  "durationSeconds": 0,
+  "fadeMs": 350,
+  "allowSkip": true,
+  "mute": true,
+  "volume": 65,
+  "target": {
+    "mode": "desktop",
+    "command": "shell:AppsFolder\\OpenAI.Codex_2p2nqsd0c76g0!App",
+    "arguments": [],
+    "workingDirectory": "",
+    "windowProcess": ""
+  }
+}
