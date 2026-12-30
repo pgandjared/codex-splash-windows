@@ -108,7 +108,7 @@ if (!(Test-Path .\config.json)) { Copy-Item .\config.example.json .\config.json 
 
 管理器在首次运行时创建 `library.json`。自动同步可在管理器顶部关闭。手动移除的壁纸会被自动同步跳过，「立即同步」可以找回仍订阅的条目。
 
-实际配置、动画库、窗口位置、封面缓存、本地视频、日志和编译产物均已加入 [Git 忽略规则](.gitignore)。第三方 mpv 的版权与许可文本见 [third-party](third-party/)。
+实际配置、动画库、窗口位置、封面缓存、本地视频、日志和编译产物均已加入 [Git 忽略规则](.gitignore)。
 
 ## 测试
 
@@ -120,3 +120,9 @@ if (!(Test-Path .\config.json)) { Copy-Item .\config.example.json .\config.json 
 ```
 
 基础测试可单独运行。其余测试需要已生成的 `media\intro.mp4` 和相应的播放或封面依赖。管理器测试在临时库内模拟拖入、切换和工坊下载。后两项测试需要交互式 Windows 桌面，会短暂显示测试窗口。
+
+## 开源协议
+
+Codex Splash 的原创代码采用 [MIT 许可证](LICENSE)。© 2026 pgandjared。
+
+免安装版中的 libmpv、FFmpeg 和 FFprobe 等第三方组件按各自的许可证分发。详见压缩包内的 `third-party/NOTICE.txt` 和随附的许可文件。仓库中的 [third-party](third-party/) 目录也收录了 mpv 的版权声明和许可文本。
