@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="62" viewBox="0 0 344 62" role="img" aria-labelledby="title">
+  <title id="title">下载 Windows 免安装版 ZIP</title>
+  <defs>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0.85">
+      <stop stop-color="#88f2d7"/>
+      <stop offset="1" stop-color="#51d9b7"/>
+    </linearGradient>
+  </defs>
+  <rect y="2" width="344" height="60" rx="14" fill="#189a80"/>
+  <rect x=".5" y=".5" width="343" height="59" rx="13.5" fill="url(#mint)" stroke="#269e85"/>
+  <path d="M3 15a12 12 0 0 1 12-12h314a12 12 0 0 1 12 12" fill="none" stroke="white" stroke-opacity=".38"/>
+  <g fill="none" stroke="#082e29" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 18v16m-7-7 7 7 7-7"/>
+    <path d="M23 34v4a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3v-4"/>
+  </g>
+  <text x="59" y="37" font-size="19" font-weight="700" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#072b25">下载 Windows 免安装版</text>
+  <rect x="276" y="17" width="47" height="26" rx="7" fill="#0b443a"/>
+  <text x="300" y="35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#acffe8">ZIP</text>
+</svg>
